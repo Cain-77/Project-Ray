@@ -1,0 +1,39 @@
+Project Ray — Binary Distribution License
+
+Copyright (c) 2026 Cain
+All rights reserved.
+
+This repository and associated GitHub release assets contain only the built binary (Windows executable) for Project Ray. The source code is proprietary and is not included in this repository.
+
+Permitted use:
+- You may download and run the distributed executable for personal, educational, or evaluation purposes.
+
+Restrictions (unless you have a separate written license from the copyright holder):
+- Redistribution, commercial redistribution, sublicensing, modification, reverse-engineering, decompilation or extraction of source code from the binary is prohibited.
+- Repackaging the executable into a competing product or embedding it into a commercial distribution is prohibited.
+
+Third-party components and open-source software used by this product are licensed separately. See `THIRD_PARTY_NOTICES.txt` for details and links to upstream license texts.
+
+If you would like a commercial license, source access, or redistribution rights, contact the copyright holder (Cain) for terms and pricing.Project Ray — Binary Distribution License (BINARY_LICENSE)
+
+Copyright (c) 2026 Cain
+All rights reserved.
+
+This repository contains the distributed Windows binary for Project Ray and associated documentation files. The source code for Project Ray is proprietary and is not included in this repository.
+
+Permitted uses
+- You may download, run, and distribute the provided binary (EXE) as-is for personal, educational, or commercial purposes.
+- Redistribution of the binary must include this license file and the `THIRD_PARTY_NOTICES.txt` file.
+
+Restrictions
+- You may NOT decompile, reverse engineer, disassemble, or otherwise attempt to obtain the source code from the binary.
+- You may NOT sublicense or repackage the binary without explicit written permission from the copyright owner.
+
+Disclaimer
+- THE BINARY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THE COPYRIGHT OWNER IS NOT LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF THE BINARY.
+
+Third-party components
+- This binary bundles third-party libraries and assets that are licensed under their own terms. See `THIRD_PARTY_NOTICES.txt` and `LIVE2D_NOTICE.txt` for details and attribution.
+
+Contact
+- For licensing questions contact: atulmathur789@gmail.com
